@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VALORANT - Noticias</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&family=Barlow+Condensed:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/noticias.css">
+</head>
+<body>
+    
+    <nav>
+        <div class="logo">VALOR<span>ANT</span></div>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="agentes.html">Agentes</a></li>
+            <li><a href="modos.html">Modos</a></li>
+            <li><a href="noticias.html">Noticias</a></li>
+        </ul>
+        <button>Jugar Gratis</button>
+    </nav>
+
+    <div class="page-hero">
+        <h1>Noticias <span>Recientes</span></h1>
+        <p>Mantente al día con todo lo que pasa en el mundo de Valorant.</p>
+    </div>
+
+    <section id="noticias">
+        <div class="noticias-grid">
+            <div class="noticia-card">
+                <div class="noticia-fecha">Mayo 2026</div>
+                <h3>Nuevo agente confirmado para el Episodio 9</h3>
+                <p>Riot Games anunció un nuevo agente con habilidades nunca antes vistas en el juego.</p>
+                <a href="https://playvalorant.com/es-mx/news/" target="_blank">Leer más →</a>
+            </div>
+            <div class="noticia-card">
+                <div class="noticia-fecha">Abril 2026</div>
+                <h3>Nuevo mapa: Abyss llega al modo competitivo</h3>
+                <p>El mapa Abyss ya está disponible en la rotación competitiva oficial de Valorant.</p>
+                <a href="https://playvalorant.com/es-mx/news/" target="_blank">Leer más →</a>
+            </div>
+            <div class="noticia-card">
+                <div class="noticia-fecha">Marzo 2026</div>
+                <h3>Valorant Mobile anunciado oficialmente</h3>
+                <p>Riot Games confirma el lanzamiento de Valorant para dispositivos móviles este año.</p>
+                <a href="https://playvalorant.com/es-mx/news/" target="_blank">Leer más →</a>
+            </div>
+            <div class="noticia-card">
+                <div class="noticia-fecha">Febrero 2026</div>
+                <h3>Temporada de Rangos: grandes cambios para 2026</h3>
+                <p>Riot anuncia cambios importantes al sistema de rangos para hacer el juego más justo.</p>
+                <a href="https://playvalorant.com/es-mx/news/" target="_blank">Leer más →</a>
+            </div>
+            <div class="noticia-card">
+                <div class="noticia-fecha">Enero 2026</div>
+                <h3>VCT 2026: los mejores equipos del mundo compiten</h3>
+                <p>El campeonato mundial de Valorant regresa con más equipos y mayor premio en metálico.</p>
+                <a href="https://valorantesports.com" target="_blank">Leer más →</a>
+            </div>
+            <div class="noticia-card">
+                <div class="noticia-fecha">Diciembre 2025</div>
+                <h3>Nueva skin collection: Elderflame 2.0</h3>
+                <p>La colección más popular de Valorant regresa con nuevas armas y efectos visuales.</p>
+                <a href="https://playvalorant.com/es-mx/news/" target="_blank">Leer más →</a>
+            </div>
+        </div>
+    </section>
+
+<center>
+        <section id="formulario">
+        <h2>Suscríbete a las <span>Noticias</span></h2>
+        <p>Recibe las últimas noticias de Valorant directamente.</p>
+        <div class="form-group">
+            <input type="text" id="nombre" placeholder="Tu nombre" />
+            <input type="email" id="email" placeholder="Tu correo electrónico" />
+            <textarea id="mensaje" placeholder="¿Qué te gustaría saber sobre Valorant?"></textarea>
+            <button onclick="enviarFormulario()">Suscribirse</button>
+            <p class="mensaje-exito" id="exito">✅ ¡Gracias! Te has suscrito correctamente.</p>
+        </div>
+    </section>
+</center>
+
+    <footer class="site-footer">
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-pinterest-p"></i></a>
+        </div>
+
+        <div class="footer-copy">
+            <p>© 2026 Riot Games. Página hecha con HTML y CSS.</p>
+        </div>
+    </footer>
+
+    <script>
+        function enviarFormulario() {
+            var nombre = document.getElementById('nombre').value;
+            var email = document.getElementById('email').value;
+
+            if (nombre === '' || email === '') {
+                alert('Por favor completa tu nombre y correo.');
+                return;
+            }
+
+            document.getElementById('exito').style.display = 'block';
+            document.getElementById('nombre').value = '';
+            document.getElementById('email').value = '';
+            document.getElementById('mensaje').value = '';
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,470 @@
+/* RESET BÁSICO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --rojo: #ff4655;
+    --oscuro: #0f1923;
+    --negro: #070d13;
+    --blanco: #ece8e1;
+    --gris: #768079;
+}
+
+body {
+    background-color: var(--negro);
+    color: var(--blanco);
+    font-family: 'Barlow Condensed', sans-serif;
+    overflow-x: hidden;
+}
+
+/* NAVEGACIÓN */
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 60px;
+    background-color: rgba(7, 13, 19, 0.95);
+    backdrop-filter: blur(5px);
+    z-index: 1000;
+}
+
+.logo {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 28px;
+    letter-spacing: 6px;
+    color: var(--blanco);
+}
+
+.logo span {
+    color: var(--rojo);
+}
+
+nav ul {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+nav ul a {
+    text-decoration: none;
+    color: var(--gris);
+    font-size: 14px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-weight: 700;
+    transition: color 0.3s;
+}
+
+nav ul a:hover {
+    color: var(--rojo);
+}
+
+nav button {
+    background: var(--rojo);
+    color: white;
+    border: none;
+    padding: 10px 28px;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+nav button:hover {
+    background-color: #e03e4b;
+}
+
+/* SECCIÓN INICIO */
+#inicio {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 100px 60px 0;
+    background-color: var(--oscuro);
+}
+
+#inicio h1 {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: clamp(60px, 10vw, 120px);
+    font-weight: 700;
+    line-height: 1;
+    text-transform: uppercase;
+}
+
+#inicio h1 span {
+    color: var(--rojo);
+}
+
+#inicio p {
+    margin-top: 20px;
+    font-size: clamp(16px, 3vw, 20px);
+    color: var(--gris);
+    max-width: 500px;
+}
+
+.inicio-botones {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+#inicio button {
+    background: var(--rojo);
+    color: white;
+    border: none;
+    padding: 16px 48px;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+#inicio button:hover {
+    background-color: #e03e4b;
+    transform: translateY(-2px);
+}
+
+/* UTILIDADES COMUNES DE SECCIONES */
+section {
+    padding: 100px 60px;
+}
+
+h2 {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: clamp(40px, 6vw, 64px);
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+}
+
+h2 span {
+    color: var(--rojo);
+}
+
+section > p {
+    color: var(--gris);
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+/* GRILLAS ADAPTABLES */
+.agentes-grid,
+.modos-grid,
+.noticias-grid,
+.links-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+/* TARJETAS COMUNES */
+.agente-card,
+.noticia-card,
+.link-card {
+    background-color: var(--negro);
+    padding: 30px;
+    cursor: pointer;
+    border-left: 3px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.agente-card {
+    background-color: var(--oscuro);
+}
+
+.agente-card:hover,
+.noticia-card:hover,
+.link-card:hover {
+    border-left: 3px solid var(--rojo);
+    background-color: #111c27;
+    transform: translateY(-5px);
+}
+
+/* ESPECÍFICO AGENTES */
+.agente-card img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3/4;
+    object-fit: cover;
+    object-position: top;
+    margin-bottom: 16px;
+}
+
+.agente-card h3 {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--blanco);
+}
+
+.agente-card .rol {
+    font-size: 12px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--rojo);
+    margin-top: 4px;
+}
+
+.agente-card .desc {
+    font-size: 15px;
+    color: var(--gris);
+    margin-top: 12px;
+    line-height: 1.6;
+}
+
+.ver-mas {
+    color: var(--rojo);
+    text-decoration: none;
+    font-size: 16px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    display: inline-block;
+    margin-top: 30px;
+}
+
+.ver-mas:hover {
+    text-decoration: underline;
+}
+
+/* VIDEO SECTION */
+#video {
+    background-color: var(--negro);
+}
+
+.video-wrapper {
+    max-width: 900px;
+    width: 100%;
+    margin: 0 auto;
+    border: 3px solid var(--rojo);
+}
+
+.video-container {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* NOTICIAS & LINKS */
+#noticias {
+    background-color: var(--oscuro);
+}
+
+#links {
+    background-color: var(--negro);
+}
+
+.noticia-fecha {
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--rojo);
+    margin-bottom: 12px;
+}
+
+.noticia-card h3, .link-card h3 {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--blanco);
+    margin-bottom: 12px;
+}
+
+.link-card {
+    text-decoration: none;
+    display: block;
+    background-color: var(--oscuro);
+}
+
+.link-card h3 {
+    text-transform: uppercase;
+    font-size: 26px;
+}
+
+.noticia-card p, .link-card p {
+    font-size: 15px;
+    color: var(--gris);
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+.noticia-card a, .link-card span {
+    color: var(--rojo);
+    text-decoration: none;
+    font-size: 14px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.noticia-card a:hover {
+    text-decoration: underline;
+}
+
+/* CTA */
+#cta {
+    background-color: var(--rojo);
+    text-align: center;
+}
+
+#cta h2 {
+    font-size: clamp(40px, 8vw, 80px);
+    color: white;
+}
+
+#cta h2 span {
+    color: white;
+}
+
+#cta p {
+    font-size: clamp(16px, 4vw, 20px);
+    color: rgba(255, 255, 255, 0.9);
+    margin-top: 16px;
+    letter-spacing: 1px;
+}
+
+#cta button {
+    margin-top: 40px;
+    background-color: white;
+    color: var(--rojo);
+    border: none;
+    padding: 18px 56px;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+#cta button:hover {
+    transform: scale(1.05);
+}
+
+/* =========================================
+   NUEVO FOOTER REDISEÑADO (Imagen)
+========================================= */
+.site-footer {
+    background-color: #000000;
+    padding: 60px 20px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+/* Contenedor de iconos sociales */
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 42px;
+    height: 42px;
+    background-color: #1a1a1a;
+    color: #ffffff;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+    background-color: var(--rojo);
+    transform: translateY(-3px);
+}
+
+/* Menú de categorías del footer */
+.footer-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    list-style: none;
+}
+
+.footer-nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: color 0.3s;
+}
+
+.footer-nav a:hover {
+    color: var(--rojo);
+}
+
+/* Texto de Copyright */
+.footer-copy {
+    color: #555555;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    margin-top: 10px;
+    text-align: center;
+}
+
+
+/* MEDIA QUERIES (Móviles) */
+@media (max-width: 768px) {
+    nav ul {
+        display: none;
+    }
+    
+    nav {
+        padding: 15px 20px;
+    }
+    
+    section {
+        padding: 80px 20px;
+    }
+
+    #inicio {
+        padding-top: 100px;
+    }
+
+    .inicio-botones {
+        flex-direction: column;
+    }
+    
+    .inicio-botones button {
+        width: 100%;
+        margin: 0;
+    }
+
+    /* Ajustes específicos del nuevo footer para móviles */
+    .footer-nav {
+        gap: 15px;
+        flex-direction: column;
+        align-items: center;
+    }
+}
